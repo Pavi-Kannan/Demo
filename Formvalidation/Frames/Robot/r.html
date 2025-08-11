@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dancing Robot</title>
+  <link rel="stylesheet" href="r.css">
+</head>
+<body>
+  <main class="stage">
+    <h1 class="title">Dancing Robot 🤖</h1>
+    <div class="robot" id="robot">
+      <div class="head">
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+        <div class="mouth"></div>
+        <div class="antenna"><span></span></div>
+      </div>
+
+      <div class="torso">
+        <div class="panel">
+          <div class="light l1"></div>
+          <div class="light l2"></div>
+          <div class="light l3"></div>
+        </div>
+      </div>
+
+      <div class="arms">
+        <div class="arm left">
+          <div class="upper"></div>
+          <div class="lower"></div>
+          <div class="hand"></div>
+        </div>
+        <div class="arm right">
+          <div class="upper"></div>
+          <div class="lower"></div>
+          <div class="hand"></div>
+        </div>
+      </div>
+
+      <div class="legs">
+        <div class="leg left"><div class="thigh"></div><div class="shin"></div><div class="foot"></div></div>
+        <div class="leg right"><div class="thigh"></div><div class="shin"></div><div class="foot"></div></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="danceBtn" class="btn">Dance</button>
+      <label class="tempo">Tempo: <input id="tempo" type="range" min="60" max="160" value="100"></label>
+      <label class="beat"><input id="beatToggle" type="checkbox" checked> Beat</label>
+    </div>
+
+    <p class="hint small">Tip: adjust tempo for slower/faster moves.</p>
+  </main>
+
+  <script src="r.js"></script>
+</body>
+</html>

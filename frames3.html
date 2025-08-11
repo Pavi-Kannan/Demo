@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Frames Gallery - Text Version</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        
+        h1 {
+            text-align: center;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            margin: auto;
+        }
+        
+        .frame {
+            border: 10px solid #fff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-radius: 10px;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 150px;
+            text-align: center;
+            padding: 15px;
+        }
+        
+        .frame:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .text-content {
+            font-size: 18px;
+            font-weight: bold;
+            color: #444;
+        }
+        
+        .caption {
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Beautiful Frames Gallery - Text</h1>
+
+    <div class="gallery">
+        <div class="frame">
+            <div class="text-content">Nature's Beauty</div>
+            <div class="caption">Flower View</div>
+        </div>
+        <div class="frame">
+            <div class="text-content">Peaceful Beaches</div>
+            <div class="caption">Beach View</div>
+        </div>
+        <div class="frame">
+            <div class="text-content">Blooming Flowers</div>
+            <div class="caption">Flower Bloom</div>
+        </div>
+        <div class="frame">
+            <div class="text-content">Mountain Adventure</div>
+            <div class="caption">Mountain Escape</div>
+        </div>
+        <div class="frame">
+            <div class="text-content">City at Night</div>
+            <div class="caption">City Lights</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

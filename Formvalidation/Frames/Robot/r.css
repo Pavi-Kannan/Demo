@@ -1,0 +1,104 @@
+:root{
+  --bg1: #0f1724;
+  --bg2: #081029;
+  --accent: #00e5ff;
+  --accent2: #ff5ab4;
+  --panel: #101827;
+  --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  background: radial-gradient(800px 400px at 10% 10%, rgba(0,230,255,0.06), transparent),
+              linear-gradient(180deg,var(--bg1),var(--bg2));
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  color:#e6f0ff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+
+.stage{
+  width:960px;
+  max-width:95vw;
+  text-align:center;
+}
+
+.title{font-size:28px;margin:0 0 14px;font-weight:700;letter-spacing:0.4px}
+
+.robot{
+  width:360px;
+  margin:10px auto 18px;
+  position:relative;
+  transform-origin:center bottom;
+}
+
+/* head */
+.head{
+  width:160px;height:120px;margin:0 auto;border-radius:12px;
+  background:linear-gradient(180deg, #202b3a, #14202a);
+  border:2px solid rgba(255,255,255,0.04);
+  position:relative;box-shadow:0 10px 30px rgba(2,6,23,0.6);
+}
+.eye{
+  width:26px;height:26px;border-radius:50%;
+  background:#051018;box-shadow:0 0 12px rgba(0,230,255,0.25) inset;
+  position:absolute;top:36px
+}
+.eye.left{left:34px; border:4px solid rgba(0,230,255,0.08)}
+.eye.right{right:34px;border:4px solid rgba(255,90,180,0.06)}
+.mouth{width:86px;height:10px;background:linear-gradient(90deg,#002f3f,#2b0024);border-radius:20px;position:absolute;left:50%;transform:translateX(-50%);bottom:18px;border:1px solid rgba(255,255,255,0.03)}
+.antenna{position:absolute;left:50%;transform:translateX(-50%);top:-22px}
+.antenna span{display:block;width:6px;height:22px;background:linear-gradient(180deg,#ffd166,#ff6b6b);margin:0 auto;border-radius:4px;box-shadow:0 6px 12px rgba(255,107,107,0.12)}
+
+/* torso */
+.torso{width:220px;height:140px;margin:12px auto 0;border-radius:12px;background:linear-gradient(180deg,#0c1622,#071018);border:2px solid rgba(255,255,255,0.03);position:relative}
+.panel{width:120px;height:72px;background:linear-gradient(180deg,#08121a,#0f2733);margin:14px auto;border-radius:8px;display:flex;align-items:center;justify-content:space-around;padding:12px;border:1px solid rgba(255,255,255,0.02)}
+.light{width:14px;height:14px;border-radius:50%;box-shadow:0 0 10px rgba(0,0,0,0.2) inset}
+.l1{background:linear-gradient(90deg,#00e5ff,#00b3ff)}
+.l2{background:linear-gradient(90deg,#ff5ab4,#ff8ecf)}
+.l3{background:linear-gradient(90deg,#ffd166,#ffb84d)}
+
+/* arms */
+.arms{display:flex;justify-content:space-between;position:relative;top:-8px;padding:0 18px}
+.arm{width:120px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.upper{width:18px;height:58px;background:linear-gradient(180deg,#1b2a36,#0b1a24);border-radius:8px}
+.lower{width:14px;height:48px;background:linear-gradient(180deg,#14202a,#081218);border-radius:8px;transform-origin:top center}
+.hand{width:22px;height:22px;border-radius:6px;background:linear-gradient(90deg,#ffd166,#ff6b6b);box-shadow:0 0 12px rgba(255,107,107,0.12)}
+
+/* legs */
+.legs{display:flex;justify-content:space-between;padding:0 68px;margin-top:6px}
+.leg{width:64px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.thigh{width:22px;height:52px;background:linear-gradient(180deg,#14202a,#0b1a24);border-radius:10px}
+.shin{width:18px;height:52px;background:linear-gradient(180deg,#0e1a22,#071218);border-radius:10px;transform-origin:top center}
+.foot{width:56px;height:18px;border-radius:6px;background:linear-gradient(90deg,#00e5ff,#ff5ab4)}
+
+/* controls */
+.controls{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:12px}
+.btn{background:linear-gradient(90deg,#ff5ab4,#00e5ff);border:0;color:#071323;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,0.5)}
+.tempo{display:flex;align-items:center;gap:8px;color:var(--accent);font-weight:600}
+.tempo input{accent-color:var(--accent)}
+.beat{display:flex;align-items:center;gap:6px;color:var(--accent2);font-weight:600}
+
+.hint{opacity:0.8;margin-top:10px}
+
+/* dancing animations */
+.dancing .head{animation:head-tilt var(--dur,1s) ease-in-out infinite}
+.dancing .robot{animation:body-bounce var(--dur,1s) ease-in-out infinite}
+.dancing .arm.left .lower{animation:arm-swing-left var(--dur,1s) ease-in-out infinite}
+.dancing .arm.right .lower{animation:arm-swing-right var(--dur,1s) ease-in-out infinite}
+.dancing .leg.left .shin{animation:leg-kick-left calc(var(--dur,1s) * 1.05) ease-in-out infinite}
+.dancing .leg.right .shin{animation:leg-kick-right calc(var(--dur,1s) * 1.05) ease-in-out infinite}
+.dancing .light.l1{animation:blink 0.5s infinite}
+.dancing .light.l2{animation:blink 0.6s infinite}
+.dancing .light.l3{animation:blink 0.7s infinite}
+
+/* keyframes */
+@keyframes head-tilt{ 0%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(6deg)}100%{transform:translateY(0) rotate(-4deg)} }
+@keyframes body-bounce{ 0%{transform:translateY(0)}50%{transform:translateY(-12px)}100%{transform:translateY(0)} }
+@keyframes arm-swing-left{ 0%{transform:rotate(0deg)}50%{transform:rotate(-50deg)}100%{transform:rotate(0deg)} }
+@keyframes arm-swing-right{ 0%{transform:rotate(0deg)}50%{transform:rotate(50deg)}100%{transform:rotate(0deg)} }
+@keyframes leg-kick-left{ 0%{transform:rotate(0deg)}50%{transform:rotate(-28deg)}100%{transform:rotate(0deg)} }
+@keyframes leg-kick-right{ 0%{transform:rotate(0deg)}50%{transform:rotate(28deg)}100%{transform:rotate(0deg)} }
+@keyframes blink{ 0%{opacity:1;filter:drop-shadow(0 0 8px rgba(0,230,255,0.7))}50%{opacity:0.2;filter:none}100%{opacity:1} }

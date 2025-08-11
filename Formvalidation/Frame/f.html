@@ -1,0 +1,81 @@
+<html>
+    <head>
+        <title>Frames and Banner</title>
+        <style>
+            body {
+                font-family:Arial, Helvetica, sans-serif;
+                background-color:#f3fcbc;
+                margin:0;
+                padding:0;
+            }
+            h1 {
+                text-align:center; 
+                padding:20px;
+                color:black;
+            }
+            .gal {  
+                display:grid;
+                grid-template-columns:1fr 1fr 1fr 1fr; 
+                gap:20px;
+                margin:auto;
+            }
+            .frm { 
+                border:10px solid rgb(255, 221, 213);
+                box-shadow:black;
+                overflow:hidden;
+                transition:transform 0.3,box-shadow 0.5s;
+                border-radius:10px;
+                background-color:rgb(233, 222, 222);
+            }
+            .frm img { 
+                width:100%;
+                height:auto;
+                display:block;
+                transition:transform 0.5s;
+            }
+            .frm:hover {
+                transform:translateY(-5px);
+                box-shadow:palevioletred;
+            }
+            .frm:hover img { 
+                transform:scale(1.15);
+            }
+            .pics { 
+                text-align:center;
+                padding:10px;
+                font-weight:bold;
+                color:black;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Frames Gallery</h1>
+<div class="gal">
+<div class="frm">
+<img src="https://thumbs.dreamstime.com/b/two-flowers-drops-3872007.jpg">
+<div class="pics">Flower Image</div>
+</div>     
+    <div class="frm">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGtb7bAcnUwn-3Eb68KqWI1d3b1nTJDyCd6Q&s">
+                <div class="pics">Flower Blooms</div>
+            </div>
+            
+            <div class="frm">
+                <img src="https://plus.unsplash.com/premium_photo-1676070096139-66df1c816625?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8aGQlMjBmbG93ZXJzfGVufDB8fDB8fHww">
+                <div class="pics">Flower Image</div>
+            </div>
+             <div class="frm">
+                <img src="https://thumbs.dreamstime.com/b/two-flowers-drops-3872007.jpg">
+                <div class="pics">Flower Image</div>
+            </div>
+             <div class="frm">
+                <img src="https://thumbs.dreamstime.com/b/two-flowers-drops-3872007.jpg">
+                <div class="pics">Flower Image</div>
+            </div>
+             <div class="frm">
+                <img src="https://media.istockphoto.com/id/1363837438/photo/baroque-style-photo-of-bouquet.jpg?s=612x612&w=0&k=20&c=LGmeumOVEpj9et5OUjydgl_BDZ0bMlYDOxDyat3K4lI=">
+                <div class="pics">Flower Image</div>
+            </div>
+        </div>
+    </body>
+</html>

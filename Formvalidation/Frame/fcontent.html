@@ -1,0 +1,94 @@
+<html>
+    <head>
+        <title>Frames and Banner</title>
+        <style>
+            body {
+                font-family:Arial, Helvetica, sans-serif;
+                background-color:#8b77fd;
+                background:linear-gradient(to right,#ffb700,#ffa3d7);
+                margin:0;
+                padding:0;
+            }
+            h1 {
+                text-align:center; 
+                padding:20px;
+                color:black;
+            }
+            .gal {  
+                display:grid;
+                grid-template-columns:1fr 1fr 1fr 1fr; 
+                gap:20px;
+                margin:auto;
+            }
+            .frm { 
+                border:10px solid rgb(8, 139, 175);
+                box-shadow:black;
+                overflow:hidden;
+                transition:transform 0.3,box-shadow 0.5s;
+                border-radius:10px;
+                background-color:rgb(236, 181, 243);
+                display:flex;
+                flex-direction: column;
+                justify-content:center; 
+                align-items:center ;
+                min-height:150px;
+                text-align:center;
+                padding:15px;
+            }
+            .frm img { 
+                width:100%;
+                height:auto;
+                display:block;
+                transition:transform 0.5s;
+            }
+            .frm:hover {
+                transform:translateY(-5px);
+                box-shadow:palevioletred;
+            }
+            .frm:hover img { 
+                transform:scale(1.15);
+            }
+            .pics { 
+                text-align:center;
+                padding:10px;
+                font-weight:bold;
+                color:black;
+            }
+            .text { 
+               font-size:16px;
+               font-weight:bold;
+               color:dimgrey; 
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Frames Content</h1>
+<div class="gal">
+<div class="frm">
+<div class="text">Here is the Frame content which tells us about the frames</div>
+<div class="pics">Frame Content</div>
+</div>     
+    <div class="frm">
+                <div class="text">Here is the Frame content which tells us about the frames</div>
+                <div class="pics">Flower Blooms</div>
+            </div>
+            
+            <div class="frm">
+               <div class="text">Here is the Frame content which tells us about the frames</div>
+                <div class="pics">Flower Image</div>
+            </div>
+             <div class="frm">
+                <div class="text">Here is the Frame content which tells us about the frames</div>
+                <div class="pics">Flower Image</div>
+            </div>
+             <div class="frm">
+                <div class="text">Here is the Frame content which tells us about the frames</div>
+                <div class="pics">Flower Image</div>
+            </div>
+             <div class="frm">
+               <div class="text">Here is the Frame content which tells us about the frames</div>
+                <div class="pics">Flower Image</div>
+            </div>
+        </div>
+    </body>
+</html>
